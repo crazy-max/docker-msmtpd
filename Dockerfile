@@ -3,7 +3,7 @@
 # renovate: datasource=github-tags depName=marlam/msmtp
 ARG MSMTP_VERSION=1.8.34
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION=1.10.0
 
